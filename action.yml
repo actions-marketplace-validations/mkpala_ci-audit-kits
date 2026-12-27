@@ -1,5 +1,5 @@
 name: "CI Security, SQL, Docker & Kubernetes Audit Gate"
-description: "Zero-dependency Python CI/CD security gates for GitHub Actions, Kubernetes, Dockerfiles, and SQL migrations with SARIF 2.1.0 output."
+description: "Zero-dependency CI/CD security gates for GitHub Actions, Kubernetes, Dockerfiles, and SQL migrations (SARIF 2.1.0)."
 author: "Mehmet Kerem Pala"
 branding:
   icon: "shield"
