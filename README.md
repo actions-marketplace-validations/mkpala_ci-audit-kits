@@ -91,6 +91,13 @@ Teams preparing for **ISO/IEC 27001:2022**, **SOC 2 Type II**, and **CIS Benchma
 - **Atlassian Jira Cloud (`Runs on Atlassian`, zero external egress):**
   - [jira-drift-auditor](https://github.com/mkpala/jira-drift-auditor) — ISO 27001 / SOC 2 permission scheme & workflow drift auditor *(submitted to Atlassian Marketplace under review `ECOHELP-201986`)*.
   - [jira-secret-pii-scanner](https://github.com/mkpala/jira-secret-pii-scanner) — 12-rule Secret, Token & PII Exposure Scanner (Luhn, IBAN Mod-97, TCKN, Shannon entropy) with zero raw secret storage & SHA-256 redacted evidence *(submitted to Atlassian Marketplace under review `ECOHELP-202808`)*.
+- **Practical Offline Toolkits (One-Time, Zero Subscriptions — Gumroad):**
+  - [SME Cashflow & Invoice Aging Tracker 2027 (DE + EN Excel) — €29](https://kerempala.gumroad.com/l/kmu-cashflow-invoice-tracker-2027)
+  - [E-Rechnung (XRechnung / ZUGFeRD) → Excel Converter (DE) — Free / €49](https://kerempala.gumroad.com/l/spggbd)
+  - [5 Ready-to-Import n8n + AI Business Automation Blueprints — $34](https://kerempala.gumroad.com/l/bkvbxe)
+  - [Bank CSV & Invoice XML to Excel Cleaner Toolkit — $24](https://kerempala.gumroad.com/l/jiidfu)
+  - [WordPress & Shopify Speed Audit Kit — $22](https://kerempala.gumroad.com/l/hbfqjf)
+  - [SQL Server Backup & Recovery Risk Report (PowerShell) — $19](https://kerempala.gumroad.com/l/nboed)
 
 Questions or custom enterprise procurement? Reach out via GitHub (`@mkpala`) or `mehmetkerempala@gmail.com`.
 
